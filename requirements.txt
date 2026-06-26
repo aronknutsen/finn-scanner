@@ -1,0 +1,6 @@
+requests
+anthropic
+playwright
+beautifulsoup4
+cloudscraper
+python-dotenv
