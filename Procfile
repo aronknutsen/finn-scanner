@@ -1,1 +1,1 @@
-worker: playwright install chromium && python scanner.py
+worker: python scanner.py
